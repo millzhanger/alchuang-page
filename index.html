@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miller Zhang - Computer Science Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">Miller Zhang</h1>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
+                <li><a href="#skills" class="hover:text-blue-600 transition">Skills</a></li>
+                <li><a href="#projects" class="hover:text-blue-600 transition">Projects</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
+            </ul>
+            <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <ul class="flex flex-col space-y-2 p-4">
+                <li><a href="#about" class="block hover:text-blue-600">About</a></li>
+                <li><a href="#skills" class="block hover:text-blue-600">Skills</a></li>
+                <li><a href="#projects" class="block hover:text-blue-600">Projects</a></li>
+                <li><a href="#contact" class="block hover:text-blue-600">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm Miller Zhang</h2>
+                <p class="text-lg md:text-xl mb-6 opacity-90">Computer Science student passionate about building digital tools that solve everyday problems</p>
+                <div class="flex gap-4">
+                    <a href="#contact" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Get In Touch</a>
+                    <a href="#projects" class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">View Projects</a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="unnamed.jpg" alt="Miller Zhang Profile Photo" class="w-64 h-64 rounded-full object-cover shadow-lg border-4 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl md:text-4xl font-bold mb-8 text-center">About Me</h3>
+            <div class="max-w-3xl mx-auto">
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    I'm a Computer Science student with a passion for creating innovative digital solutions. I'm particularly interested in building tools and applications that make a real difference in people's everyday lives. With a strong foundation in programming and web development, I'm constantly learning new technologies and best practices to improve my craft.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed mt-4">
+                    I believe in clean code, user-centered design, and the power of technology to solve complex problems. Whether it's a small utility or a larger application, I approach every project with dedication and attention to detail.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl md:text-4xl font-bold mb-12 text-center">Skills</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Programming Skills -->
+                <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition">
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">Programming</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>Python</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>Java</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Web Development Skills -->
+                <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition">
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">Web Development</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>HTML</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>CSS</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>JavaScript</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Technologies -->
+                <div class="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition">
+                    <h4 class="text-2xl font-bold text-blue-600 mb-4">Tools & Technologies</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>Git & Version Control</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-blue-600 mr-2">✓</span>
+                            <span>Responsive Design</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl md:text-4xl font-bold mb-12 text-center">Projects & Achievements</h3>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-gray-50 rounded-lg shadow-lg p-8">
+                    <p class="text-lg text-gray-700 text-center mb-6">
+                        Share your past projects and achievements here to showcase your work and experience.
+                    </p>
+                    <div class="text-center">
+                        <p class="text-gray-600 mb-4">Coming soon - Add your projects with links and descriptions</p>
+                        <a href="#contact" class="text-blue-600 font-semibold hover:underline">Contact me to discuss my work →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-3xl md:text-4xl font-bold mb-8">Let's Connect</h3>
+            <p class="text-lg mb-8 opacity-90">Feel free to reach out if you'd like to discuss projects, collaborate, or just say hello!</p>
+            
+            <div class="max-w-md mx-auto">
+                <div class="bg-white bg-opacity-10 rounded-lg p-8 backdrop-blur-sm">
+                    <p class="text-xl font-semibold mb-2">Email</p>
+                    <a href="mailto:alchuanghy@gmail.com" class="text-white hover:underline break-all mb-8 block text-lg">
+                        alchuanghy@gmail.com
+                    </a>
+                    
+                    <div class="mt-8 pt-8 border-t border-white border-opacity-20">
+                        <p class="text-sm opacity-75">Connect with me on social media or send me an email</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p>&copy; 2026 Miller Zhang. All rights reserved.</p>
+            <p class="text-gray-400 text-sm mt-2">Built with HTML, CSS, JavaScript, and Tailwind CSS</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
